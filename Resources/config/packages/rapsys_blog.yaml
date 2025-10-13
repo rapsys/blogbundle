@@ -168,6 +168,9 @@ doctrine:
             collate: 'utf8mb4_unicode_ci'
     # Orm configuration
     orm:
+        # Controler resolver
+        controller_resolver:
+            auto_mapping: false
         # Replace repository factory
         repository_factory: 'Rapsys\BlogBundle\Factory\RepositoryFactory'
 
