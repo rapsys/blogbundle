@@ -103,9 +103,9 @@ class Configuration implements ConfigurationInterface {
 			//TODO: copy to '%kernel.translator.fallbacks%'
 			'locales' => [ 'en_gb' ],
 			'logo' => [
+				'alt' => 'John Doe\'s blog logo',
 				'png' => '@RapsysBlog/png/logo.png',
-				'svg' => '@RapsysBlog/svg/logo.svg',
-				'alt' => 'John Doe\'s blog logo'
+				'svg' => '@RapsysBlog/svg/logo.svg'
 			],
 			'path' => is_link(($prefix = is_dir('public') ? './public/' : './').($link = 'bundles/'.str_replace('_', '', $alias))) && is_dir(realpath($prefix.$link)) || is_dir($prefix.$link) ? $link : dirname(__DIR__).'/Resources/public',
 			'root' => 'rapsys_blog',
@@ -182,9 +182,9 @@ class Configuration implements ConfigurationInterface {
 					->arrayNode('logo')
 						->addDefaultsIfNotSet()
 						->children()
+							->scalarNode('alt')->defaultValue($defaults['logo']['alt'])->end()
 							->scalarNode('png')->defaultValue($defaults['logo']['png'])->end()
 							->scalarNode('svg')->defaultValue($defaults['logo']['svg'])->end()
-							->scalarNode('alt')->defaultValue($defaults['logo']['alt'])->end()
 						->end()
 					->end()
 					->scalarNode('path')->defaultValue($defaults['path'])->end()
