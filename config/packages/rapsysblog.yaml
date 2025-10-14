@@ -139,7 +139,7 @@ rapsysuser:
                 title:
                     page: 'Recover'
         mail:
-            subject: 'Welcome back %%recipient_name%% to %%head.site%%'
+            subject: 'Welcome back %%recipient_name%% to %%title.site%%'
             html: '@RapsysBlog/mail/recover.html.twig'
             text: '@RapsysBlog/mail/recover.text.twig'
             context:
@@ -158,7 +158,7 @@ rapsysuser:
                 title:
                     page: 'Register'
         mail:
-            subject: 'Welcome %%recipient_name%% to %%head.site%%'
+            subject: 'Welcome %%recipient_name%% to %%title.site%%'
             html: '@RapsysBlog/mail/register.html.twig'
             text: '@RapsysBlog/mail/register.text.twig'
             context:
