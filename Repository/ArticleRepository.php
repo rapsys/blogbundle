@@ -128,7 +128,7 @@ SQL;
 				'created' => $data['created'],
 				'updated' => $data['updated'],
 				'modified' => $data['modified'],
-				'link' => $this->router->generate('rapsys_blog_article_view', ['id' => $id, 'slug' => $slug]),
+				'link' => $this->router->generate('rapsysblog_article_view', ['id' => $id, 'slug' => $slug]),
 				'keywords' => []
 			];
 
@@ -146,7 +146,7 @@ SQL;
 					'id' => $id,
 					'slug' => $slug = $data['k_slugs'][$k],
 					'title' => $data['k_titles'][$k],
-					'link' => $this->router->generate('rapsys_blog_keyword_view', ['id' => $id, 'slug' => $slug]),
+					'link' => $this->router->generate('rapsysblog_keyword_view', ['id' => $id, 'slug' => $slug]),
 				];
 			}
 		}
@@ -246,7 +246,7 @@ SQL;
 			'created' => $data['created'],
 			'updated' => $data['updated'],
 			'modified' => $data['modified'],
-			'link' => $this->router->generate('rapsys_blog_article_view', ['id' => $id, 'slug' => $slug]),
+			'link' => $this->router->generate('rapsysblog_article_view', ['id' => $id, 'slug' => $slug]),
 			'alternates' => [],
 			'keywords' => []
 		];
@@ -265,7 +265,7 @@ SQL;
 				'id' => $kid,
 				'slug' => $slug = $data['k_slugs'][$k],
 				'title' => $data['k_titles'][$k],
-				'link' => $this->router->generate('rapsys_blog_keyword_view', ['id' => $kid, 'slug' => $slug]),
+				'link' => $this->router->generate('rapsysblog_keyword_view', ['id' => $kid, 'slug' => $slug]),
 			];
 		}
 
@@ -283,7 +283,7 @@ SQL;
 				'locale' => $locale,
 				'slug' => $slug = $data['kat_slugs'][$k],
 				'title' => $data['kat_titles'][$k],
-				'link' => $this->router->generate('rapsys_blog_article_view', ['_locale' => $locale, 'id' => $id, 'slug' => $slug]),
+				'link' => $this->router->generate('rapsysblog_article_view', ['_locale' => $locale, 'id' => $id, 'slug' => $slug]),
 			];
 		}
 
