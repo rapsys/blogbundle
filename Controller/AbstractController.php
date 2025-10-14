@@ -337,7 +337,7 @@ abstract class AbstractController extends BaseAbstractController implements Serv
 			'logo' => $this->config['logo'],
 			'next' => null,
 			'prev' => null,
-			'root' => $this->router->generate($this->config['root']),
+			'root' => $this->config['root'],
 			'title' => [
 				'page' => null,
 				'section' => null,
