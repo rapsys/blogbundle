@@ -3,9 +3,9 @@
 	<tbody>
 		<tr>
 			<td colspan="2">
-				<h2 title="{% trans %}Subject{% endtrans %}">{{ 'Welcome back to %head.site%'|trans({'%head.site%': head.site}) }}</h2>
+				<h2 title="{% trans %}Subject{% endtrans %}">{{ 'Welcome back to %title.site%'|trans({'%title.site%': title.site}) }}</h2>
 				<h3>{% if recipient_name %}{{ 'Hi %recipient_name%,'|trans({'%recipient_name%': recipient_name}) }}{% else %}{% trans %}Hi,{% endtrans %}{% endif %}</h3>
-				<p>{{ 'Thanks so much for rejoining %head.site%, the blog program.'|trans({'%head.site%': head.site}) }}</p>
+				<p>{{ 'Thanks so much for rejoining %title.site%, the blog program.'|trans({'%title.site%': title.site}) }}</p>
 				<p>{% trans %}To recover your account follow this link:{% endtrans %}</p>
 				<p><a href="{{ recover_url|escape('html_attr') }}" class="link">{{ recover_url }}</a></p>
 			</td>
