@@ -79,8 +79,6 @@ rapsysuser:
         languages: '%rapsysblog.languages%'
     #Route replacement
     route:
-        index:
-            name: 'rapsysblog'
         register:
             name: 'rapsysuser_register'
     #Translate replacement
@@ -101,8 +99,6 @@ rapsysuser:
         admin:
             mail: true
             slug: true
-        route:
-            index: 'root'
         view:
             edit: 'Rapsys\BlogBundle\Form\EditType'
             name: '@RapsysBlog/form/edit.html.twig'
@@ -110,34 +106,33 @@ rapsysuser:
                 title:
                     page: 'Modify account'
                 password: 'Modify password'
+                root: '%rapsysblog.root%'
     #Index replacement
     index:
-        route:
-            index: 'root'
         view:
             name: '@RapsysBlog/user/index.html.twig'
             context:
                 title:
                     page: 'User list'
+                root: '%rapsysblog.root%'
     #Login replacement
     login:
-        route:
-            index: 'root'
         view:
             name: '@RapsysBlog/form/login.html.twig'
             context:
                 title:
                     page: 'Login'
+                root: '%rapsysblog.root%'
     #Recover replacement
     recover:
         route:
-            index: 'root'
             recover: 'recover_url'
         view:
             name: '@RapsysBlog/form/recover.html.twig'
             context:
                 title:
                     page: 'Recover'
+                root: '%rapsysblog.root%'
         mail:
             subject: 'Welcome back %%recipient_name%% to %%title.site%%'
             html: '@RapsysBlog/mail/recover.html.twig'
@@ -149,7 +144,6 @@ rapsysuser:
             pseudonym: false
             slug: false
         route:
-            index: 'root'
             confirm: 'confirm_url'
         view:
             form: 'Rapsys\BlogBundle\Form\RegisterType'
@@ -157,6 +151,7 @@ rapsysuser:
             context:
                 title:
                     page: 'Register'
+                root: '%rapsysblog.root%'
         mail:
             subject: 'Welcome %%recipient_name%% to %%title.site%%'
             html: '@RapsysBlog/mail/register.html.twig'
