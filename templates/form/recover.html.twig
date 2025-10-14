@@ -2,27 +2,23 @@
 {% block content %}
 	<section class="form">
 		<header>
-			<h2><a href="{{ path('rapsysuser_recover') }}">{{ title }}</a></h2>
+			<h2><a href="{{ path('rapsysuser_recover') }}">{{ title.page }}</a></h2>
 		</header>
 		<section>
-			{% if sent %}
-				<p class="message notice">{% trans %}Your account recovery message has been sent{% endtrans %}</p>
-			{% else %}
-				{{ form_start(recover) }}
-					{% if recover.mail is defined %}
-						{{ form_row(recover.mail) }}
-					{% endif %}
+			{{ form_start(recover) }}
+				{% if recover.mail is defined %}
+					{{ form_row(recover.mail) }}
+				{% endif %}
 
-					{% if recover.password is defined %}
-						{{ form_row(recover.password) }}
-					{% endif %}
+				{% if recover.password is defined %}
+					{{ form_row(recover.password) }}
+				{% endif %}
 
-					{{ form_row(recover.submit) }}
+				{{ form_row(recover.submit) }}
 
-					{# Render CSRF token etc .#}
-					<footer style="display:none">{{ form_rest(recover) }}</footer>
-				{{ form_end(recover) }}
-			{% endif %}
+				{# Render CSRF token etc .#}
+				<footer style="display:none">{{ form_rest(recover) }}</footer>
+			{{ form_end(recover) }}
 		</section>
 	</section>
 {% endblock %}
