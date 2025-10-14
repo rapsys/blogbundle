@@ -2,7 +2,7 @@
 {% block content %}
 	<section id="content">
 		<header>
-			<h1><a href="{{ path('rapsys_blog_user') }}">{{ title }}</a></h1>
+			<h1><a href="{{ path('rapsysblog_user') }}">{{ title.page }}</a></h1>
 		</header>
 		<section>
 			{% for user in users %}
@@ -47,14 +47,14 @@
 				</article>
 			{% endfor %}
 		</section>
-		{% if head.prev is defined or head.next is defined %}
+		{% if ( prev is defined and prev ) or ( next is defined and next ) %}
 			<footer>
 				<nav class="pager">
-					{% if head.prev is defined %}
-						<a href="{{ head.prev }}" rel="prev">&lt; {% trans %}Previous users{% endtrans %}</a>
+					{% if prev is defined and prev %}
+						<a href="{{ prev }}" rel="prev">&lt; {% trans %}Previous users{% endtrans %}</a>
 					{% endif %}
-					{% if head.next is defined %}
-						<a href="{{ head.next }}" rel="next">{% trans %}Next users{% endtrans %} &gt;</a>
+					{% if next is defined and next %}
+						<a href="{{ next }}" rel="next">{% trans %}Next users{% endtrans %} &gt;</a>
 					{% endif %}
 				</nav>
 			</footer>

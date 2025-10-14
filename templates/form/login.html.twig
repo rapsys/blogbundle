@@ -2,7 +2,7 @@
 {% block content %}
 	<section class="form">
 		<header>
-			<h2><a href="{{ path('rapsys_user_login') }}">{{ title }}</a></h2>
+			<h2><a href="{{ path('rapsysuser_login') }}">{{ title.page }}</a></h2>
 		</header>
 		<section>
 			{{ form_start(login) }}
@@ -20,7 +20,7 @@
 	{% if recover is defined %}
 		<section class="form">
 			<header>
-				<h2><a href="{{ path('rapsys_user_recover') }}">{% trans %}Recover{% endtrans %}</a></h2>
+				<h2><a href="{{ path('rapsysuser_recover') }}">{% trans %}Recover{% endtrans %}</a></h2>
 			</header>
 			<section>
 				{{ form_start(recover) }}
