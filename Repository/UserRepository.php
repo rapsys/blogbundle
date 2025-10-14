@@ -197,8 +197,8 @@ SQL;
 				'modified' => $data['modified'],
 				'civility' => $data['civility'],
 				#'slug' => $data['slug'],
-				'link' => $this->router->generate('rapsys_blog_user_view', ['id' => $data['id'], 'slug' => $data['slug']]),
-				'edit' => $this->router->generate('rapsys_user_edit', ['mail' => $short = $this->slugger->short($data['mail']), 'hash' => $this->slugger->hash($short)]),
+				'link' => $this->router->generate('rapsysblog_user_view', ['id' => $data['id'], 'slug' => $data['slug']]),
+				'edit' => $this->router->generate('rapsysuser_edit', ['mail' => $short = $this->slugger->short($data['mail']), 'hash' => $this->slugger->hash($short)]),
 				'articles' => [],
 				'groups' => []
 			];
@@ -214,7 +214,7 @@ SQL;
 					$ret[$data['id']]['groups'][$id] = [
 						'title' => /*$group = */$this->translator->trans($titles[$k]),
 						#'slug' => $this->slugger->slug($group)
-						#'link' => $this->router->generate('rapsys_user_group_view', ['id' => $id, 'slug' => $this->slugger->short($group)])
+						#'link' => $this->router->generate('rapsysuser_group_view', ['id' => $id, 'slug' => $this->slugger->short($group)])
 					];
 				}
 			}
@@ -246,7 +246,7 @@ SQL;
 							'description' => $descriptions[$k],
 							#'slug' => $slugs[$k],
 							'title' => $titles[$k],
-							'link' => $this->router->generate('rapsys_blog_article_view', ['id' => $id, 'slug' => $slugs[$k]]),
+							'link' => $this->router->generate('rapsysblog_article_view', ['id' => $id, 'slug' => $slugs[$k]]),
 							//TODO: replace with keywords !!!
 							'keywords' => []
 						];
@@ -265,7 +265,7 @@ SQL;
 								$ret[$data['id']]['articles'][$id]['keywords'][$kid] = [
 									#'slug' => $slugs[$k],
 									'title' => $titles[$k],
-									'link' => $this->router->generate('rapsys_blog_keyword_view', ['id' => $kid, 'slug' => $slugs[$k]]),
+									'link' => $this->router->generate('rapsysblog_keyword_view', ['id' => $kid, 'slug' => $slugs[$k]]),
 								];
 							}
 						}
@@ -421,8 +421,8 @@ SQL;
 			'modified' => $data['modified'],
 			'civility' => $data['civility'],
 			'slug' => $data['slug'],
-			'link' => $this->router->generate('rapsys_blog_user_view', ['id' => $data['id'], 'slug' => $data['slug']]),
-			'edit' => $this->router->generate('rapsys_user_edit', ['mail' => $short = $this->slugger->short($data['mail']), 'hash' => $this->slugger->hash($short)]),
+			'link' => $this->router->generate('rapsysblog_user_view', ['id' => $data['id'], 'slug' => $data['slug']]),
+			'edit' => $this->router->generate('rapsysuser_edit', ['mail' => $short = $this->slugger->short($data['mail']), 'hash' => $this->slugger->hash($short)]),
 			'articles' => [],
 			'groups' => []
 		];
@@ -438,7 +438,7 @@ SQL;
 				$return['groups'][$id] = [
 					'title' => /*$group = */$this->translator->trans($titles[$k]),
 					#'slug' => $this->slugger->slug($group)
-					#'link' => $this->router->generate('rapsys_user_group_view', ['id' => $id, 'slug' => $this->slugger->short($group)])
+					#'link' => $this->router->generate('rapsysuser_group_view', ['id' => $id, 'slug' => $this->slugger->short($group)])
 				];
 			}
 		}
@@ -470,7 +470,7 @@ SQL;
 						'description' => $descriptions[$k],
 						#'slug' => $slugs[$k],
 						'title' => $titles[$k],
-						'link' => $this->router->generate('rapsys_blog_article_view', ['id' => $id, 'slug' => $slugs[$k]]),
+						'link' => $this->router->generate('rapsysblog_article_view', ['id' => $id, 'slug' => $slugs[$k]]),
 						//TODO: replace with keywords !!!
 						'keywords' => []
 					];
@@ -489,7 +489,7 @@ SQL;
 							$return['articles'][$id]['keywords'][$kid] = [
 								#'slug' => $slugs[$k],
 								'title' => $titles[$k],
-								'link' => $this->router->generate('rapsys_blog_keyword_view', ['id' => $kid, 'slug' => $slugs[$k]]),
+								'link' => $this->router->generate('rapsysblog_keyword_view', ['id' => $kid, 'slug' => $slugs[$k]]),
 							];
 						}
 					}
