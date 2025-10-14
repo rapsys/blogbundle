@@ -25,22 +25,19 @@ class RegisterType extends BaseRegisterType {
 	/**
 	 * {@inheritdoc}
 	 */
-	public function buildForm(FormBuilderInterface $builder, array $options): FormBuilderInterface {
+	public function buildForm(FormBuilderInterface $builder, array $options): void {
 		//Call parent build form
-		$form = parent::buildForm($builder, $options);
+		parent::buildForm($builder, $options);
 
 		//Add extra pseudonym field
 		if (!empty($options['pseudonym'])) {
-			$form->add('pseudonym', TextType::class, ['attr' => ['placeholder' => 'Your pseudonym'], 'required' => false]);
+			$builder->add('pseudonym', TextType::class, ['attr' => ['placeholder' => 'Your pseudonym'], 'required' => false]);
 		}
 
 		//Add extra slug field
 		if (!empty($options['slug'])) {
-			$form->add('slug', TextType::class, ['attr' => ['placeholder' => 'Your slug'], 'required' => false]);
+			$builder->add('slug', TextType::class, ['attr' => ['placeholder' => 'Your slug'], 'required' => false]);
 		}
-
-		//Return form
-		return $form;
 	}
 
 	/**
@@ -64,6 +61,6 @@ class RegisterType extends BaseRegisterType {
 	 * {@inheritdoc}
 	 */
 	public function getName(): string {
-		return 'rapsys_blog_register';
+		return 'rapsysuser_register';
 	}
 }
