@@ -108,7 +108,7 @@ class Configuration implements ConfigurationInterface {
 				'svg' => '@RapsysBlog/svg/logo.svg'
 			],
 			'path' => is_link(($prefix = is_dir('public') ? './public/' : './').($link = 'bundles/'.str_replace('_', '', $alias))) && is_dir(realpath($prefix.$link)) || is_dir($prefix.$link) ? $link : dirname(__DIR__).'/Resources/public',
-			'root' => 'rapsys_blog',
+			'root' => 'rapsysblog',
 			'title' => 'John Doe\'s blog',
 		];
 
