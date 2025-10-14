@@ -338,7 +338,7 @@ services:
         public: true
     #Register contact form type
     Rapsys\BlogBundle\Form\ContactType:
-        arguments: [ '@rapsyspack.image_util', '@rapsyspack.slugger_util', '@translator' ]
+        arguments: [ '@rapsyspack.image_util', '@rapsyspack.slugger_util', '@translator', true ]
         tags: [ 'form.type' ]
 
 # Twig configuration
