@@ -98,7 +98,7 @@ class KeywordController extends AbstractController {
 		);
 
 		//Set title
-		$this->context['title'] = $this->translator->trans('Keywords list');
+		$this->context['title']['page'] = $this->translator->trans('Keywords list');
 
 		//Set description
 		$this->context['description'] = $this->translator->trans('Welcome to raphaël\'s developer diary keyword listing');
@@ -127,7 +127,7 @@ class KeywordController extends AbstractController {
 		//With invalid slug
 		if ($slug !== $this->context['keyword']['slug']) {
 			//Redirect on correctly spelled keyword
-			return $this->redirectToRoute('rapsys_blog_keyword_view', ['id' => $this->context['keyword']['id'], 'slug' => $this->context['keyword']['slug']], Response::HTTP_MOVED_PERMANENTLY);
+			return $this->redirectToRoute('rapsysblog_keyword_view', ['id' => $this->context['keyword']['id'], 'slug' => $this->context['keyword']['slug']], Response::HTTP_MOVED_PERMANENTLY);
 		}
 
 		//Set modified
@@ -191,7 +191,7 @@ class KeywordController extends AbstractController {
 		);
 
 		//Set title
-		$this->context['title'] = $this->context['keyword']['title'];
+		$this->context['title']['page'] = $this->context['keyword']['title'];
 
 		//Set description
 		$this->context['description'] = $this->context['keyword']['description'];
