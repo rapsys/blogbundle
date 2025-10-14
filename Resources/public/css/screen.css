@@ -191,6 +191,10 @@ section header p {
 	text-align: justify;
 }
 
+article header p {
+	margin-bottom: 0;
+}
+
 article section,
 section section {
 	padding: 0 .5rem;
