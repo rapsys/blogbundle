@@ -20,8 +20,13 @@ use Symfony\Component\Form\Extension\Core\Type\SubmitType;
 use Symfony\Component\Validator\Constraints\Email;
 use Symfony\Component\Validator\Constraints\NotBlank;
 
+use Rapsys\BlogBundle\RapsysBlogBundle;
+
 use Rapsys\PackBundle\Form\CaptchaType;
 
+/**
+ * {@inheritdoc}
+ */
 class ContactType extends CaptchaType {
 	/**
 	 * {@inheritdoc}
@@ -44,13 +49,13 @@ class ContactType extends CaptchaType {
 	 */
 	public function configureOptions(OptionsResolver $resolver): void {
 		//Set defaults
-		$resolver->setDefaults(['error_bubbling' => true]);
+		$resolver->setDefaults(['captcha' => true, 'translation_domain' => RapsysBlogBundle::getAlias()]);
 	}
 
 	/**
 	 * {@inheritdoc}
 	 */
-	public function getName() {
-		return 'contact_form';
+	public function getName(): string {
+		return 'rapsysblog_contact';
 	}
 }
