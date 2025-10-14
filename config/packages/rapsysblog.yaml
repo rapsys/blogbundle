@@ -337,7 +337,7 @@ services:
         #arguments: [ '@service_container', '@router',  '%kernel.project_dir%/var/cache', '%rapsyspack.path%', 'facebook', '%rapsysblog.path%/png/facebook.png', { irishgrover: '%rapsysblog.path%/ttf/irishgrover.v10.ttf', labelleaurore: '%rapsysblog.path%/ttf/labelleaurore.v10.ttf', dejavusans: '%rapsysblog.path%/ttf/dejavusans.2.37.ttf', droidsans: '%rapsysblog.path%/ttf/droidsans.regular.ttf' } ]
         public: true
     #Register contact form type
-    Rapsys\BlogBundle\Form\ContactType:
+    Rapsys\PackBundle\Form\ContactType:
         arguments: [ '@rapsyspack.image_util', '@rapsyspack.slugger_util', '@translator', true ]
         tags: [ 'form.type' ]
 
