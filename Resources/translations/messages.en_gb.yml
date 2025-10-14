@@ -39,14 +39,14 @@ Your message: Your message
 Send: Send
 Your message has been sent: Your message has been sent
 , edited the %date%: , edited the %date%
-Thanks so much for joining %head.site%, the blog program.: Thanks so much for joining %head.site%, the blog program.
+Thanks so much for joining %title.site%, the blog program.: Thanks so much for joining %title.site%, the blog program.
 'To finalize your account follow this link:': 'To finalize your account follow this link:'
-Thanks so much for rejoining %head.site%, the blog program.: Thanks so much for rejoining %head.site%, the blog program.
+Thanks so much for rejoining %title.site%, the blog program.: Thanks so much for rejoining %title.site%, the blog program.
 'To recover your account follow this link': 'To recover your account follow this link:'
-Welcome back to %head.site%: Welcome back to %head.site%
+Welcome back to %title.site%: Welcome back to %title.site%
 Hi %recipient_name%,: Hi %recipient_name%,
 Hi,: Hi,
-Welcome to %head.site%: Welcome to %head.site%
+Welcome to %title.site%: Welcome to %title.site%
 Dev log: Dev log
 Recover: Recover
 Your account has been disabled: Your account has been disabled

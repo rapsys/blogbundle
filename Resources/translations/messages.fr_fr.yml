@@ -39,14 +39,14 @@ Your message: Votre message
 Send: Envoyer
 Your message has been sent: Votre message a été envoyé
 , edited the %date%: , edité le %date%
-Thanks so much for joining %head.site%, the blog program.: Merci d'avoir rejoint %head.site%, le programme de blog.
+Thanks so much for joining %title.site%, the blog program.: Merci d'avoir rejoint %title.site%, le programme de blog.
 'To finalize your account follow this link:': 'Pour finaliser votre compte suivez ce lien:'
-Thanks so much for rejoining %head.site%, the blog program.: Merci d'avoir rejoint de nouveau %head.site%, le programme de blog.
+Thanks so much for rejoining %title.site%, the blog program.: Merci d'avoir rejoint de nouveau %title.site%, le programme de blog.
 'To recover your account follow this link': 'Pour récupérer votre compte suivez ce lien:'
-Welcome back to %head.site%: Bienvenue à nouveau sur %head.site%
+Welcome back to %title.site%: Bienvenue à nouveau sur %title.site%
 Hi %recipient_name%,: Salut %recipient_name%,
 Hi,: Salut,
-Welcome to %head.site%: Bienvenue sur %head.site%
+Welcome to %title.site%: Bienvenue sur %title.site%
 Dev log: Journal de développement
 Recover: Récupérer
 Your account has been disabled: Votre compte a été désactivé
