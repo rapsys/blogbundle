@@ -6,26 +6,22 @@
 			<p>{{ description }}</p>
 		</header>
 		<section>
-			{% if sent is defined and sent %}
-				<p>{% trans %}Your message has been sent{% endtrans %}</p>
-			{% else %}
-				{{ form_start(contact) }}
-					{{ form_row(contact.subject) }}
+			{{ form_start(contact) }}
+				{{ form_row(contact.subject) }}
 
-					{{ form_row(contact.name) }}
+				{{ form_row(contact.name) }}
 
-					{{ form_row(contact.mail) }}
+				{{ form_row(contact.mail) }}
 
-					{{ form_row(contact.message) }}
+				{{ form_row(contact.message) }}
 
-					{{ form_row(contact.captcha) }}
+				{{ form_row(contact.captcha) }}
 
-					{{ form_row(contact.submit) }}
+				{{ form_row(contact.submit) }}
 
-					{# Render CSRF token etc .#}
-					<div style="display:none">{{ form_rest(contact) }}</div>
-				{{ form_end(contact) }}
-			{% endif %}
+				{# Render CSRF token etc .#}
+				<div style="display:none">{{ form_rest(contact) }}</div>
+			{{ form_end(contact) }}
 		</section>
 	</section>
 {% endblock %}
