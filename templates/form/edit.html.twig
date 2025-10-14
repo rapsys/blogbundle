@@ -2,7 +2,7 @@
 {% block content %}
 	<section class="form">
 		<header>
-			<h2><a href="{{ head.canonical }}">{{ title }}</a></h2>
+			<h2><a href="{{ canonical }}">{{ title.page }}</a></h2>
 		</header>
 		<section>
 			{% if disabled is defined and disabled %}
@@ -11,55 +11,55 @@
 				<p class="message notice">{% trans %}Your verification mail has been sent, to activate your account follow the confirmation link inside{% endtrans %}</p>
 				<p class="message warning">{% trans %}If you did not receive a verification mail, check your Spam or Junk mail folder{% endtrans %}</p>
 			{% else %}
-				{{ form_start(edit) }}
-					{% if edit.mail is defined %}
-						{{ form_row(edit.mail) }}
+				{{ form_start(register) }}
+					{% if register.mail is defined %}
+						{{ form_row(register.mail) }}
 					{% endif %}
 
-					{% if edit.password is defined %}
-						{{ form_row(edit.password) }}
+					{% if register.password is defined %}
+						{{ form_row(register.password) }}
 					{% endif %}
 
-					{% if edit.civility is defined %}
-						{{ form_row(edit.civility) }}
+					{% if register.civility is defined %}
+						{{ form_row(register.civility) }}
 					{% endif %}
 
-					{% if edit.forename is defined %}
-						{{ form_row(edit.forename) }}
+					{% if register.forename is defined %}
+						{{ form_row(register.forename) }}
 					{% endif %}
 
-					{% if edit.surname is defined %}
-						{{ form_row(edit.surname) }}
+					{% if register.surname is defined %}
+						{{ form_row(register.surname) }}
 					{% endif %}
 
-					{% if edit.pseudonym is defined %}
-						{{ form_row(edit.pseudonym) }}
+					{% if register.pseudonym is defined %}
+						{{ form_row(register.pseudonym) }}
 					{% endif %}
 
-					{% if edit.slug is defined %}
-						{{ form_row(edit.slug) }}
+					{% if register.slug is defined %}
+						{{ form_row(register.slug) }}
 					{% endif %}
 
-					{% if edit.active is defined %}
-						{{ form_row(edit.active) }}
+					{% if register.active is defined %}
+						{{ form_row(register.active) }}
 					{% endif %}
 
-					{% if edit.enable is defined %}
-						{{ form_row(edit.enable) }}
+					{% if register.enable is defined %}
+						{{ form_row(register.enable) }}
 					{% endif %}
 
-					{{ form_row(edit.submit) }}
+					{{ form_row(register.submit) }}
 
 					{# Render CSRF token etc .#}
-					<footer style="display:none">{{ form_rest(edit) }}</footer>
-				{{ form_end(edit) }}
+					<footer style="display:none">{{ form_rest(register) }}</footer>
+				{{ form_end(register) }}
 			{% endif %}
 		</section>
 	</section>
 	{% if reset is defined %}
 		<section class="form">
 			<header>
-				<h2><a href="{{ head.canonical }}">{{ password }}</a></h2>
+				<h2><a href="{{ canonical }}">{{ password }}</a></h2>
 			</header>
 			<section>
 				{{ form_start(reset) }}
