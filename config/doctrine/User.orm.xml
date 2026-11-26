@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<doctrine-mapping xmlns="http://doctrine-project.org/schemas/orm/doctrine-mapping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://doctrine-project.org/schemas/orm/doctrine-mapping https://www.doctrine-project.org/schemas/orm/doctrine-mapping.xsd">
+  <entity repository-class="Rapsys\BlogBundle\Repository\UserRepository" name="Rapsys\BlogBundle\Entity\User" table="users">
+    <field name="pseudonym" type="string" length="64" nullable="true" />
+    <field name="slug" type="string" length="64" unique="true" nullable="true" />
+    <one-to-many field="articles" target-entity="Rapsys\BlogBundle\Entity\Article" mapped-by="user" fetch="LAZY" />
+    <one-to-many field="user_translations" target-entity="Rapsys\BlogBundle\Entity\UserTranslation" mapped-by="user" fetch="LAZY" />
+	<association-overrides>
+      <association-override name="groups">
+        <join-table name="users_groups">
+          <join-columns>
+            <join-column name="user_id" referenced-column-name="id" />
+          </join-columns>
+          <inverse-join-columns>
+            <join-column name="group_id" referenced-column-name="id" />
+          </inverse-join-columns>
+        </join-table>
+      </association-override>
+	</association-overrides>
+  </entity>
+</doctrine-mapping>
