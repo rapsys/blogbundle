@@ -168,13 +168,22 @@ doctrine:
             collate: 'utf8mb4_unicode_ci'
     # Orm configuration
     orm:
-        # Controler resolver
-        controller_resolver:
-            auto_mapping: false
+        # Mapping
+        mappings:
+            RapsysBlogBundle:
+                type: 'xml'
+                prefix: 'Rapsys\BlogBundle\Entity'
+                is_bundle: true
+                dir: 'config/doctrine'
+            RapsysUserBundle:
+                type: 'xml'
+                prefix: 'Rapsys\UserBundle\Entity'
+                is_bundle: true
+                dir: 'config/doctrine'
+
         # Replace repository factory
         repository_factory: 'Rapsys\BlogBundle\Factory\RepositoryFactory'
-
-        #Force resolution of UserBundle entities to BlogBundle one
+        # Force resolution of UserBundle entities to BlogBundle one
         #XXX: without these lines, relations are lookup in parent namespace ignoring BlogBundle extension
         resolve_target_entities:
             Rapsys\UserBundle\Entity\Group: 'Rapsys\BlogBundle\Entity\Group'
