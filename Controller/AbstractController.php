@@ -78,7 +78,7 @@ abstract class AbstractController extends BaseAbstractController implements Serv
 	/**
 	 * Modified DateTime
 	 */
-	protected \DateTime $modified;
+	protected \DateTimeImmutable $modified;
 
 	/**
 	 * Page integer
@@ -351,7 +351,7 @@ abstract class AbstractController extends BaseAbstractController implements Serv
 	 *
 	 * {@inheritdoc}
 	 */
-	protected function render(string $view, array $parameters = [], Response $response = null): Response {
+	protected function render(string $view, array $parameters = [], ?Response $response = null): Response {
 		//Create response when null
 		$response ??= new Response();
 
